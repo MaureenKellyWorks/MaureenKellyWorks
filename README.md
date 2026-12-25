@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm MaureenKellyWorks 🧪
 
-<!--
-**MaureenKellyWorks/MaureenKellyWorks** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack engineer who enjoys sci-fi movies
 
-Here are some ideas to get you started:
+Curiosity-driven developer. | Network engineer · Python & SQL · martial arts & running 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**About me:** Full-stack engineer · C++.
+
+**Off-screen:** Loves painting and birdwatching. Happiest with a coffee and a blank page.
+
+**These days:** Learning SQL and Dart; Building my dotfiles; Exploring side projects.
+
+**Things I build with:** `Scala` · `Dart` · `Rust` · `PHP` · `Kotlin & Android` · `Python & pandas` · `HTML & CSS`
+
+**Interests:** side projects, Python and developer tooling
+
+That's all for now — have a great day.
